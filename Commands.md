@@ -1,4 +1,4 @@
-These are the commands available to you from node-irc:
+These are the commands available to you for interacting with the IRC server:
 
 ### ircClient.join(channel)
 Simply joins a channel, should usually be put in the ircClient.on('ready', function ());
