@@ -28,5 +28,5 @@ or ban
 client.mode('#Node.js', '+b', nick);
 ```
 
-### kick(channel, nick, reason)
+### ircClient.kick(channel, nick, reason)
 Kicks a user from the specified channel, if reason is not provided this will default to the users nickname.
