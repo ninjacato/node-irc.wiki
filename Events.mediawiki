@@ -18,7 +18,7 @@ client.on('ready', function () {
 client.connect();
 ```
 
-== ircClient.on('CHANMSG', function (data) {]); ==
+== ircClient.on('CHANMSG', function (data) {}); ==
 
 This event will be triggered if someone says something in a channel.
 
@@ -42,7 +42,7 @@ client.on('CHANMSG', function (data) {
 });
 ```
 
-== ircClient.on('PRIVMSG', function (data) {]); ==
+== ircClient.on('PRIVMSG', function (data) {}); ==
 
 This event will be triggered if someone says something to you in a private message.
 
@@ -66,7 +66,7 @@ client.on('PRIVMSG', function (data) {
 });
 ```
 
-== ircClient.on('JOIN', function (data) {]); ==
+== ircClient.on('JOIN', function (data) {}); ==
 This event will be triggered if someone joins a channel
 
 ==== Object ====
@@ -86,7 +86,7 @@ client.on('JOIN', function (data) {
 });
 ```
 
-== ircClient.on('INVITE', function (data) {]); ==
+== ircClient.on('INVITE', function (data) {}); ==
 This event will be triggered if someone invite you to a channel.
 
 ==== Object ====
@@ -110,7 +110,7 @@ client.on('INVITE', function (data) {
 });
 ```
 
-== ircClient.on('TOPIC', function (data) {]); ==
+== ircClient.on('TOPIC', function (data) {}); ==
 This event will be triggered if someone changes the topic title of the channel
 === Object ===
 {| class="wikitable"
@@ -131,7 +131,7 @@ client.on('TOPIC', function (data) {
 });
 ```
 
-== ircClient.on('PART', function (data) {]); ==
+== ircClient.on('PART', function (data) {}); ==
 This event will be triggered if someone parts from the channel
 === Object ===
 {| class="wikitable"
@@ -152,7 +152,7 @@ client.on('PART', function (data) {
 });
 ```
 
-== ircClient.on('KICK', function (data) {]); ==
+== ircClient.on('KICK', function (data) {}); ==
 This event will be triggered if someone gets kicked from a channel.
 === Object ===
 {| class="wikitable"
@@ -179,7 +179,7 @@ client.on('KICK', function (data) {
 });
 ```
 
-== ircClient.on('QUIT', function (data) {]); ==
+== ircClient.on('QUIT', function (data) {}); ==
 This event will be triggered when someone quits the channel. Its worth noting that on most servers the quit message is picked up by a spam filter and won't be shown to the users.
 === Object ===
 {| class="wikitable"
@@ -198,7 +198,7 @@ client.on('QUIT', function (data) {
 });
 ```
 
-== ircClient.on('NICK', function (data) {]); ==
+== ircClient.on('NICK', function (data) {}); ==
 This event will be triggered if someone change their nick
 === Object ===
 {| class="wikitable"
